@@ -10252,3 +10252,42 @@ Kiến trúc,Công trình đặc biệt,Mái vòm kính,mintdotgg/free-low-poly-
 Kiến trúc,Nhà cao tầng,Tòa nhà chọc trời kính,mintdotgg/free-low-poly-models glb/glass-skyscraper.glb,b2e-197,GLB cục bộ,160124
 Nội thất,Bàn,Bàn kính,mintdotgg/free-low-poly-models glb/glass-table.glb,b2e-198,GLB cục bộ,9628
 Đồ vật,Đồ dùng cá nhân,Kính mắt,mintdotgg/free-low-poly-models glb/glasses.glb,b2e-199,GLB cục bộ,16448
+Phương tiện,Máy bay / Airbus,Airbus A320 · AMV,amvlab/aircraft-models models/A320.glb,b2f-0,GLB cục bộ,254400
+Phương tiện,Máy bay / Airbus,Airbus A320 · AMV không logo,amvlab/aircraft-models models/A320_nologo.glb,b2f-1,GLB cục bộ,250472
+Phương tiện,Máy bay / Airbus,Airbus A350 · AMV,amvlab/aircraft-models models/A350.glb,b2f-2,GLB cục bộ,224276
+Phương tiện,Máy bay / Airbus,Airbus A350 · AMV không logo,amvlab/aircraft-models models/A350_nologo.glb,b2f-3,GLB cục bộ,221828
+Phương tiện,Máy bay / Airbus,Airbus A380 · AMV,amvlab/aircraft-models models/A380.glb,b2f-4,GLB cục bộ,241580
+Phương tiện,Máy bay / Airbus,Airbus A380 · AMV không logo,amvlab/aircraft-models models/A380_nologo.glb,b2f-5,GLB cục bộ,239072
+Phương tiện,Máy bay / Boeing,Boeing 737 · AMV,amvlab/aircraft-models models/B737.glb,b2f-6,GLB cục bộ,242480
+Phương tiện,Máy bay / Boeing,Boeing 737 · AMV không logo,amvlab/aircraft-models models/B737_nologo.glb,b2f-7,GLB cục bộ,174108
+Phương tiện,Máy bay / Boeing,Boeing 787 · AMV,amvlab/aircraft-models models/B787.glb,b2f-8,GLB cục bộ,198496
+Phương tiện,Máy bay / Boeing,Boeing 787 · AMV không logo,amvlab/aircraft-models models/B787_nologo.glb,b2f-9,GLB cục bộ,200652
+Phương tiện,Máy bay GLB,Máy bay eVTOL · AMV,amvlab/aircraft-models models/EVTOL.glb,b2f-10,GLB cục bộ,192712
+Phương tiện,Máy bay GLB,Máy bay eVTOL · AMV không logo,amvlab/aircraft-models models/EVTOL_nologo.glb,b2f-11,GLB cục bộ,188348
+Phương tiện,Máy bay không người lái,Drone · AMV,amvlab/aircraft-models models/drone.glb,b2f-12,GLB cục bộ,204256
+Phương tiện,Máy bay không người lái,Drone · AMV không logo,amvlab/aircraft-models models/drone_nologo.glb,b2f-13,GLB cục bộ,200704
+Vũ trụ,Tàu vũ trụ NASA,Trực thăng Ingenuity trên Sao Hỏa · NASA,nasa/NASA-3D-Resources 3D Models/Ingenuity Mars Helicopter/Ingenuity Mars Helicopter.glb,b2f-39,GLB cục bộ,2019408
+Phương tiện,Máy bay / NASA,NASA X-57 Maxwell,nasa/NASA-3D-Resources 3D Models/X-57/X-57.glb,b2f-40,GLB cục bộ,13302236
+Phương tiện,Máy bay / Schleicher,Schleicher ASK 21 · FAM,Ysurac/FlightAirMap-3dmodels ask21/glTF2/AS21.glb,b2f-43,GLB cục bộ,1382668
+Phương tiện,Máy bay / ATR,ATR 42-500 (AT45) · FAM,Ysurac/FlightAirMap-3dmodels atr42/glTF2/AT45.glb,b2f-44,GLB cục bộ,1847844
+Phương tiện,Máy bay / ATR,ATR 72-500 (AT75) · FAM,Ysurac/FlightAirMap-3dmodels atr72/glTF2/AT75.glb,b2f-45,GLB cục bộ,2157632
+Phương tiện,Máy bay / Bell,Bell 407 · FAM,Ysurac/FlightAirMap-3dmodels b407/glTF2/B407.glb,b2f-46,GLB cục bộ,3050816
+Phương tiện,Máy bay / Boeing,Boeing 707 · FAM,Ysurac/FlightAirMap-3dmodels b707/glTF2/707.glb,b2f-47,GLB cục bộ,1423152
+Phương tiện,Máy bay / Boeing,Boeing 747 · FAM,Ysurac/FlightAirMap-3dmodels b744/glTF2/B747.glb,b2f-48,GLB cục bộ,3611044
+Phương tiện,Máy bay / Boeing,Boeing 757 · FAM,Ysurac/FlightAirMap-3dmodels b752/glTF2/757.glb,b2f-49,GLB cục bộ,2996536
+Phương tiện,Máy bay / Boeing,Boeing 767 · FAM,Ysurac/FlightAirMap-3dmodels b767/glTF2/B767.glb,b2f-50,GLB cục bộ,6088688
+Phương tiện,Máy bay / Airbus,Airbus A220-100 (BCS1) · FAM,Ysurac/FlightAirMap-3dmodels bcs1/glTF2/BCS1.glb,b2f-51,GLB cục bộ,3124820
+Phương tiện,Máy bay / Airbus,Airbus A220-300 (BCS3) · FAM,Ysurac/FlightAirMap-3dmodels bcs1/glTF2/BCS3.glb,b2f-52,GLB cục bộ,2277732
+Phương tiện,Máy bay / Cessna,Cessna 182 · FAM,Ysurac/FlightAirMap-3dmodels c182/glTF2/C182.glb,b2f-53,GLB cục bộ,5551700
+Phương tiện,Máy bay / Cessna,Cessna 208 Caravan · FAM,Ysurac/FlightAirMap-3dmodels c208/glTF2/C208.glb,b2f-54,GLB cục bộ,1674892
+Phương tiện,Máy bay / Cessna,Cessna 421 · FAM,Ysurac/FlightAirMap-3dmodels c421/glTF2/C421.glb,b2f-55,GLB cục bộ,1605364
+Phương tiện,Máy bay / Cessna,Cessna 550 Citation II · FAM,Ysurac/FlightAirMap-3dmodels c550/glTF2/C550.glb,b2f-56,GLB cục bộ,2628948
+Phương tiện,Máy bay / Bombardier,Bombardier CRJ-200 (CRJ2) · FAM,Ysurac/FlightAirMap-3dmodels crj2/glTF2/CRJ2.glb,b2f-57,GLB cục bộ,813268
+Phương tiện,Máy bay / Bombardier,Bombardier CRJ-700 (CRJ7) · FAM,Ysurac/FlightAirMap-3dmodels crj9/glTF2/CRJ7.glb,b2f-58,GLB cục bộ,2011416
+Phương tiện,Máy bay / Bombardier,Bombardier CRJ-900 (CRJ9) · FAM,Ysurac/FlightAirMap-3dmodels crj9/glTF2/CRJ9.glb,b2f-59,GLB cục bộ,2016512
+Phương tiện,Máy bay / De Havilland,de Havilland Canada DHC-4 Caribou · FAM,Ysurac/FlightAirMap-3dmodels dhc4/glTF2/DHC4.glb,b2f-60,GLB cục bộ,1763076
+Phương tiện,Máy bay / Robin,Robin DR400 (DR40) · FAM,Ysurac/FlightAirMap-3dmodels dr40/glTF2/DR40.glb,b2f-61,GLB cục bộ,1640232
+Phương tiện,Máy bay / Embraer,Embraer ERJ-145 (E145) · FAM,Ysurac/FlightAirMap-3dmodels e145/glTF2/E145.glb,b2f-62,GLB cục bộ,1431196
+Phương tiện,Máy bay / Embraer,Embraer 170 (E170) · FAM,Ysurac/FlightAirMap-3dmodels e190/glTF2/E170.glb,b2f-63,GLB cục bộ,3023912
+Phương tiện,Máy bay / Embraer,Embraer 190 (E190) · FAM,Ysurac/FlightAirMap-3dmodels e190/glTF2/E190.glb,b2f-64,GLB cục bộ,3493372
+Phương tiện,Máy bay / Embraer,Embraer 175-LR (E75L) · FAM,Ysurac/FlightAirMap-3dmodels e190/glTF2/E75L.glb,b2f-65,GLB cục bộ,3190700
