@@ -118,10 +118,10 @@ main.fold{grid-template-columns:minmax(0,1fr) 54px}
 #cards button:is([data-air^="cs2-"],[data-air^="mint-"],[data-air^="poly-"],[data-air^="abo-"],[data-air^="mat-"]) span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:16px;font-size:12px;height:32px;white-space:normal;overflow:hidden}
 .weedOptions{display:grid;gap:12px}.weedOptions label{font-size:13px;display:grid;gap:5px;color:#34574b}.weedOptions input,.weedOptions select{border:1px solid #d8e4dc;border-radius:10px;font:inherit;color:inherit;padding:10px;width:100%}
 #stage.labActive>:not(.labFrame){visibility:hidden!important} .labFrame{display:block;position:absolute;inset:0;width:100%;height:100%;border:none;z-index:50} #info .landSrc{overflow-wrap:anywhere}#info p{font-size:14px;line-height:1.6} .labDownload{display:block;border-radius:10px;background:#20654e;color:white;font-weight:600;text-align:center;padding:13px 8px;margin:10px 0;text-decoration:none}.labDownload:hover{background:#174939}#info select[aria-label]{max-width:100%;width:100%}
-#info .mhm{margin-top:16px;padding:10px 0 4px;border-top:1px solid var(--l);display:flex;align-items:flex-start;flex-wrap:wrap;gap:5px 10px}
+#info .mhm{margin:6px 0;padding:9px 12px;background:#f5f8f6;border-radius:8px;display:flex;align-items:flex-start;flex-wrap:wrap;gap:5px 10px}
  #info .mhm>*{font-size:11px;line-height:1.55;font-weight:400;color:#53685f;background:none;border:0;padding:0;margin:0;min-height:0;height:auto;width:auto;text-align:left;overflow-wrap:anywhere}
  #info .mhm a,#info .mhm button{color:#285c4c;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
- #info .mhm span{flex-basis:100%}
+ #info .mhm strong,#info .mhm span,#info .mhm p{flex-basis:100%}#info .mhm strong{font-weight:600;color:#254239}
  </style><header><strong><i data-lucide=boxes></i>Forma3D</strong><nav id=nav></nav><em>Tải miễn phí</em></header>
 <main><article id=stage><button class=view id=reset></button><div class=tools id=tools></div><div id=axes></div><div class="hint row" id=hint></div><div class="zoom row" id=zoom></div></article><aside id=sidebar><div id=switches><button hidden aria-controls=adjust aria-expanded=false title="Điều chỉnh"><i data-lucide=sliders-horizontal></i><span>Điều chỉnh</span></button><button aria-controls=info aria-expanded=true title="Thông tin và tải xuống"><i data-lucide=download></i><span>Thông tin & tải xuống</span></button></div><div id=drawer><div id=inner><div id=adjust hidden><div id=botany></div><h3>Góc nhìn 3D</h3><div id=ranges></div><div id=checks></div><button id=defaults class=wide>Đặt lại góc nhìn</button></div><div id=info></div></div></div></aside></main>
 <section><div class=row><div id=cats></div><button id=filters>Lọc</button><label class=push><i data-lucide=search></i><input type=search id=query placeholder="Tìm mô hình..."></label></div><div id=cards></div></section>
@@ -137,41 +137,32 @@ readerLink()
 </script><script>(()=>{
  const panel=document.querySelector('#info')
  function refresh(){
- if(!panel.querySelector('h1'))return
- let footer=panel.querySelector(':scope > .mhm')
- if(!footer){
- footer=document.createElement('footer');footer.className='mhm'
- const owner=document.createElement('span');owner.textContent='© MHM · Giao diện và tích hợp'
- footer.append(owner)
- panel.append(footer)
+ const title=panel.querySelector('h1')
+ if(!title)return
+ let section=panel.querySelector(':scope > .credits')
+ if(!section){
+ section=document.createElement('details')
+ section.className='credits'
+ section.innerHTML='<summary>Nguồn và thông tin bản quyền</summary><div class="mhm"><strong></strong><span>© MHM · Giao diện và tích hợp</span></div>'
+ panel.append(section)
  }
+ const footer=section.lastElementChild
+ footer.firstElementChild.textContent=title.textContent
+ const add=node=>footer.insertBefore(node,footer.lastElementChild)
  for(const a of panel.querySelectorAll(':scope > .landSrc,:scope > .source,:scope > small')){
  const text=a.textContent.trim()
- if(/\bCC0\b/i.test(text)){
- if(!a.hasAttribute('download'))a.remove()
- continue
+ if(a.matches('button.source')||/CC0|CC BY|GPL|MIT|Giấy phép|ghi công|^Nguồn|^Tham khảo|Lewis Carroll|Văn bản từ book-flip|FlightAirMap|FGMEMBERS/i.test(text))add(a)
  }
- if(a.matches('button.source')||/CC BY|GPL|MIT|Giấy phép|ghi công|^Nguồn|^Tham khảo|Lewis Carroll|Văn bản từ book-flip|FlightAirMap|FGMEMBERS/i.test(text)){
- if(text.startsWith('Văn bản từ book-flip'))a.textContent='GLB lưu hai trang đang mở.'
- footer.insertBefore(a,footer.lastElementChild)
- }
- }
- for(const source of panel.querySelectorAll(':scope > details')){
+ for(const source of panel.querySelectorAll(':scope > details:not(.credits)')){
  if(!source.textContent.includes('Cities: Skylines II'))continue
- const title=source.querySelector('summary')
- if(!title)continue
- title.textContent='Cities: Skylines II · Nguồn và quyền sử dụng'
- title.style.cssText='font-size:11px;line-height:1.55;color:#285c4c;font-weight:400;cursor:pointer'
- footer.insertBefore(source,footer.lastElementChild)
+ for(const n of [...source.children])if(n.tagName!=='SUMMARY')add(n)
+ source.remove()
  }
- if(panel.lastElementChild!==footer)panel.append(footer)
+ const exp=[...panel.querySelectorAll(':scope > details:not(.credits)')].find(el=>/tu[ỳù] chọn xuất/i.test(el.querySelector('summary')?.textContent))
+ if(exp&&exp.nextElementSibling!==section)exp.after(section)
+ else if(!exp&&panel.lastElementChild!==section)panel.append(section)
  }
  new MutationObserver(refresh).observe(panel,{childList:true})
  refresh()
 })()
 </script></html>
-
-
-
-
-
