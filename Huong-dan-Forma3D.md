@@ -35,6 +35,8 @@
 
 - **Va chạm vật rắn → Vật thể mềm** dùng Jolt Physics chạy ngoại tuyến. So sánh bóng cam không có áp suất và bóng lam áp suất 10.000 với bóng xanh lục ở giữa. Chỉnh áp suất, độ cao và trọng lực rồi quan sát biến dạng qua lưới. Bấm **Thả lại** để lặp thí nghiệm hoặc **← Vật rắn** để trở về Rapier.
 
+- **Xe và hệ thống treo → Cấu hình xe** cho phép thả GLB hoặc chọn glTF kèm BIN và ảnh cùng lúc. Mẫu được đặt trên khung vật lý dài 4 m. Chỉnh góc, độ nâng, trục và bánh để khớp mẫu. Tắt bánh mô phỏng nếu xe có bánh liền thân. Dùng WASD, phím cách để phanh. ZIP gồm HTML chạy ngoại tuyến, mã Three.js + cannon-es và cấu hình phụ thuộc. Mẫu được nhúng vào tệp xuất. Bấm **← Đường đua** để trở lại cảnh ban đầu.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
