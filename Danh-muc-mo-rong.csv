@@ -9823,3 +9823,27 @@ Phương tiện,Xe đua F1,Ferrari SF26 · Rosso Twin,Karal-maks/rosso-twin-f1 f
 Phương tiện,Xe đua F1,Ferrari SF25 · Bản web,jklin6632-dot/f1-aero docs/sf25.web.glb,f1-17,GLB cục bộ,23446388
 Phương tiện,Xe đua F1,Ferrari SF25 · Chi tiết cao,jklin6632-dot/f1-aero sf25.glb,f1-18,GLB cục bộ,41487336
 Phương tiện,Xe đua F1,Mercedes F1 · Simulator,sohomnandi/F1-Racing-Simulator car.glb,f1-19,GLB cục bộ,4021644
+Phương tiện,Ô tô,Xe concept tương lai,KhronosGroup/glTF-Sample-Assets Models/CarConcept/glTF-Binary/CarConcept.glb,b2-0,GLB cục bộ,11778688
+Phương tiện,Ô tô,Xe đồ chơi PBR,KhronosGroup/glTF-Sample-Assets Models/ToyCar/glTF-Binary/ToyCar.glb,b2-1,GLB cục bộ,5422412
+Phương tiện,Xe chuyên dụng,Xe tải Cesium,KhronosGroup/glTF-Sample-Assets Models/CesiumMilkTruck/glTF-Binary/CesiumMilkTruck.glb,b2-2,GLB cục bộ,369980
+Đồ vật,Mẫu PBR,Máy ảnh cổ điển,KhronosGroup/glTF-Sample-Assets Models/AntiqueCamera/glTF-Binary/AntiqueCamera.glb,b2-3,GLB cục bộ,17540348
+Đồ vật,Mẫu PBR,Mũ phi hành gia hư hại,KhronosGroup/glTF-Sample-Assets Models/DamagedHelmet/glTF-Binary/DamagedHelmet.glb,b2-4,GLB cục bộ,3773916
+Đồ vật,Mẫu PBR,Rồng thủy tinh tán sắc,KhronosGroup/glTF-Sample-Assets Models/DragonAttenuation/glTF-Binary/DragonAttenuation.glb,b2-7,GLB cục bộ,6401616
+Đồ vật,Mẫu PBR,Bàn cờ vua PBR,KhronosGroup/glTF-Sample-Assets Models/ABeautifulGame/glTF-Binary/ABeautifulGame.glb,b2-8,GLB cục bộ,42977928
+Đồ vật,Mẫu PBR,Đèn chuồng kim loại,KhronosGroup/glTF-Sample-Assets Models/AnisotropyBarnLamp/glTF-Binary/AnisotropyBarnLamp.glb,b2-10,GLB cục bộ,7833440
+Đồ vật,Mẫu PBR,Tủ mát công nghiệp,KhronosGroup/glTF-Sample-Assets Models/CommercialRefrigerator/glTF-Binary/CommercialRefrigerator.glb,b2-11,GLB cục bộ,10131180
+Động vật,Côn trùng,Muỗi trong hổ phách,KhronosGroup/glTF-Sample-Assets Models/MosquitoInAmber/glTF-Binary/MosquitoInAmber.glb,b2-12,GLB cục bộ,24229904
+Đồ vật,Mẫu PBR,Đèn óng ánh màng mỏng,KhronosGroup/glTF-Sample-Assets Models/IridescenceLamp/glTF-Binary/IridescenceLamp.glb,b2-13,GLB cục bộ,4083912
+Đồ vật,Mẫu PBR,Giày biến thể vật liệu,KhronosGroup/glTF-Sample-Assets Models/MaterialsVariantsShoe/glTF-Binary/MaterialsVariantsShoe.glb,b2-14,GLB cục bộ,7833592
+Nội thất,Ghế và sofa,Ghế bọc nỉ Sheen,KhronosGroup/glTF-Sample-Assets Models/SheenChair/glTF-Binary/SheenChair.glb,b2-15,GLB cục bộ,4125648
+Đồ vật,Mẫu PBR,Bình nước kim loại PBR,KhronosGroup/glTF-Sample-Assets Models/WaterBottle/glTF-Binary/WaterBottle.glb,b2-16,GLB cục bộ,8966700
+Động vật,Chim,Vịt vàng cổ điển,KhronosGroup/glTF-Sample-Assets Models/Duck/glTF-Binary/Duck.glb,b2-17,GLB cục bộ,120484
+Động vật,Thú,Cáo Low-Poly có xương,KhronosGroup/glTF-Sample-Assets Models/Fox/glTF-Binary/Fox.glb,b2-18,GLB cục bộ,162852
+Đồ vật,Mẫu PBR,Quả bơ PBR,KhronosGroup/glTF-Sample-Assets Models/Avocado/glTF-Binary/Avocado.glb,b2-19,GLB cục bộ,8110040
+Phương tiện,Ô tô,Ferrari 458 Italia,mrdoob/three.js examples/models/gltf/ferrari.glb,b2-20,GLB cục bộ,1681572
+Động vật,Chim,Chim hồng hạc bay,mrdoob/three.js examples/models/gltf/Flamingo.glb,b2-21,GLB cục bộ,77428
+Động vật,Chim,Vẹt nhiệt đới bay,mrdoob/three.js examples/models/gltf/Parrot.glb,b2-22,GLB cục bộ,97024
+Động vật,Chim,Cò trắng bay,mrdoob/three.js examples/models/gltf/Stork.glb,b2-23,GLB cục bộ,76852
+Động vật,Thú,Ngựa phi nước đại,mrdoob/three.js examples/models/gltf/Horse.glb,b2-24,GLB cục bộ,181808
+Vũ trụ,Tàu vũ trụ,Động cơ ion không gian,mrdoob/three.js examples/models/gltf/PrimaryIonDrive.glb,b2-25,GLB cục bộ,5800408
+Đồ vật,Mẫu PBR,Đĩa ô liu óng ánh,mrdoob/three.js examples/models/gltf/IridescentDishWithOlives.glb,b2-26,GLB cục bộ,4095320
