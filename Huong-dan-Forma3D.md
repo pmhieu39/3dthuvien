@@ -45,6 +45,8 @@
 
 - **Hồ nước tương tác** cho phép tạo gợn bằng chuột hoặc đặt số giọt mưa mỗi giây. Chọn bán kính và độ mạnh trong **Gợn sóng**. Mục **Vật thể** có hình cầu, khối lập phương, nút xuyến và vịt cao su. Dùng nút ☰ để xem hướng dẫn.
 
+- **Biển và sóng vỡ bờ** có tám góc nhìn và sáu màu nước. Mở **Sóng ven bờ** để chỉnh hình dạng sóng và bụi nước. Vào **Mặt nước** để chỉnh bọt, khúc xạ và vân sáng đáy biển. Bật **Hiện hiệu năng** nếu muốn xem tốc độ dựng hình.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
