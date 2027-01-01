@@ -159,7 +159,7 @@ readerLink()
  for(const n of [...source.children])if(n.tagName!=='SUMMARY')add(n)
  source.remove()
  }
- section.hidden=footer.children.length<=2
+ section.hidden=!footer.textContent.includes('Cities: Skylines II')
  const exp=[...panel.querySelectorAll(':scope > details:not(.credits)')].find(el=>/tu[ỳù] chọn xuất/i.test(el.querySelector('summary')?.textContent))
  if(exp&&exp.nextElementSibling!==section)exp.after(section)
  else if(!exp&&panel.lastElementChild!==section)panel.append(section)
