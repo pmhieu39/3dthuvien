@@ -9803,3 +9803,23 @@ Nội thất,Sách,Sách lật từ PDF hoặc ảnh,Mozilla PDF.js,sach,HTML,20
 Đường phố,Biển báo,Giá long môn Hà Nội – Nội Bài,MHM,gantry,GLB cục bộ,374384
 Đường phố,Biển báo,Biển trạm dừng nghỉ,MHM,rest-stop,GLB cục bộ,98028
 Đường phố,Biển báo,Biển chỉ hướng Đà Nẵng,MHM,distance,GLB cục bộ,100444
+Phương tiện,Xe đua F1,Xe đua cổ điển,cconsta1/threejs_car_demo static/models/vintage_racing_car/vintage_racing_car.glb,f1-0,GLB cục bộ,1463436
+Phương tiện,Xe đua F1,F1 động cơ trước · Thập niên 1950,Khare69/F1-Archive public/models/1950s_front_engine.glb,f1-1,GLB cục bộ,375088
+Phương tiện,Xe đua F1,F1 Turbo · 1988,Khare69/F1-Archive public/models/1988_turbo.glb,f1-2,GLB cục bộ,78596
+Phương tiện,Xe đua F1,F1 V10 · 2004,Khare69/F1-Archive public/models/2004_v10.glb,f1-3,GLB cục bộ,348840
+Phương tiện,Xe đua F1,F1 hiệu ứng mặt đất · 2024,Khare69/F1-Archive public/models/2024_ground_effect.glb,f1-4,GLB cục bộ,298920
+Phương tiện,Xe đua F1,F1 khí động học chủ động · 2026,Khare69/F1-Archive public/models/2026_active_aero.glb,f1-5,GLB cục bộ,417628
+Phương tiện,Xe đua F1,F1 concept · 2026,filan214/F1---2026-Car-Details dist/models/f1_2026_concept_polygon_model.glb,f1-6,GLB cục bộ,40461936
+Phương tiện,Xe đua F1,F1 2026 · Các cụm lắp ráp,filan214/F1---2026-Car-Details dist/models/qvist-2026-assemblies.glb,f1-7,GLB cục bộ,26370656
+Phương tiện,Xe đua F1,F1 Twin Garage,Skypold/f1-twin-garage assets/car.glb,f1-8,GLB cục bộ,4523772
+Phương tiện,Xe đua F1,Inside F1,guptaom31619/Inside-F1 public/models/f1car.glb,f1-9,GLB cục bộ,2065984
+Phương tiện,Xe đua F1,F13D · Xe F1,moinahmed97/F13D public/f1.glb.glb,f1-10,GLB cục bộ,19679580
+Phương tiện,Xe đua F1,Red Bull RB22 · Atlas,fadzly27/rb22-f1-atlas public/models/rb22.glb,f1-11,GLB cục bộ,3834668
+Kiến trúc,Đường đua,Nürburgring GP · Đường đua,spencer384/nurburgring-redbull-f1 public/models/nurburgring_gp.glb,f1-12,GLB cục bộ,6993932
+Phương tiện,Xe đua F1,Red Bull F1 · Nürburgring,spencer384/nurburgring-redbull-f1 public/models/redbull_f1.glb,f1-13,GLB cục bộ,2926356
+Phương tiện,Xe đua F1,Ferrari SF-24,pumeshnaidu143-debug/ferrari-sf24-3d-maker public/models/ferrari_sf24.glb,f1-14,GLB cục bộ,3729224
+Phương tiện,Xe đua F1,Ferrari · Pit Wall,yashmks1998/f1-pit-wall-visualizer public/f1_car.glb,f1-15,GLB cục bộ,18320948
+Phương tiện,Xe đua F1,Ferrari SF26 · Rosso Twin,Karal-maks/rosso-twin-f1 frontend/public/models/ferrari_sf26.glb,f1-16,GLB cục bộ,39255220
+Phương tiện,Xe đua F1,Ferrari SF25 · Bản web,jklin6632-dot/f1-aero docs/sf25.web.glb,f1-17,GLB cục bộ,23446388
+Phương tiện,Xe đua F1,Ferrari SF25 · Chi tiết cao,jklin6632-dot/f1-aero sf25.glb,f1-18,GLB cục bộ,41487336
+Phương tiện,Xe đua F1,Mercedes F1 · Simulator,sohomnandi/F1-Racing-Simulator car.glb,f1-19,GLB cục bộ,4021644
