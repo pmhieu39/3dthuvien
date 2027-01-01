@@ -9790,7 +9790,7 @@ Mô phỏng,Vật lý,Vải bay trong gió,mrdoob/three.js,vai,HTML,604933
 Mô phỏng,Vật lý,"Tay máy · FABRIK, CCD và kết hợp",upf-gti/IK-threejs,tay,HTML,647505
 Mô phỏng,Âm thanh,Âm thanh không gian,resonance-audio/resonance-audio-web-sdk,am,HTML,731899
 Mô phỏng,Ánh sáng và lửa,Khói và tia lửa,Alchemist0823/three.quarks,no,HTML,918014
-Mô phỏng,Vật lý,Va chạm vật rắn,dimforge/rapier,roi,HTML,4943807
+Mô phỏng,Vật lý,Va chạm vật rắn,jrouwe/JoltPhysics.js + dimforge/rapier,roi,HTML,11096351
 Mô phỏng,Bầu trời,Khí quyển và mây cách điệu,jolifantobambla/webgpu-sky-atmosphere + Three.js,troi,HTML,847459
 Mô phỏng,Ánh sáng và lửa,Dung nham nguội dần,mrdoob/three.js,nham,HTML,1533547
 Mô phỏng,Nước,Biển nhiệt đới,baditaflorin/threejs-water-free,tsl,HTML,1021645
