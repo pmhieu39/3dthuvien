@@ -25,6 +25,8 @@
 - Trong **Đồi núi và xói mòn → Chế độ → Đường và sông**, chọn đồng cỏ, cao nguyên hoặc núi tuyết. Chỉnh mặt đường, bề rộng đường, bề rộng sông, cây, hạt giống và độ nét. **Tải GLB** lưu cả đường, cầu, sông và rừng dưới dạng các phần riêng. Trên điện thoại, chạm **Điều chỉnh** để mở lại bảng sau khi chuyển chế độ.
 - Trong **Đồi núi và xói mòn**, bấm **Địa hình vô tận** ở phía trên trái để chuyển sang bộ sinh của ZyFou. Lần đầu khởi tạo có thể lâu khi dùng GPU yếu. Giữ W, A, S hoặc D để di chuyển, kéo để xoay và cuộn để thu phóng. GLB lưu địa hình quanh tâm với màu bề mặt. ZIP có thêm bản đồ độ cao và thông số JSON. Mặt nước động chỉ dùng trong trình xem.
 
+- **Mây thể tích → Mở VDB** cho phép chọn sáu tệp mẫu từ OpenVDB hoặc đọc tệp cục bộ tối đa 160 MiB. Kéo để xoay, cuộn để thu phóng, chọn lớp dữ liệu và điều chỉnh mật độ, góc nắng, độ nét. Trình xem hiển thị mật độ đơn sắc, không mô phỏng màu lửa. **Tải VDB gốc** giữ nguyên dữ liệu mẫu. Khi dùng ngoại tuyến, hãy tải trước tệp cần xem. Dữ liệu Disney, JangaFX và CGHeven được cung cấp qua trang tác giả và có điều kiện sử dụng riêng.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
