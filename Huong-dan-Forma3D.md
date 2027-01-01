@@ -2,7 +2,7 @@
 
 [Mở thư viện trực tuyến](https://3dthuvien.mh39.online) hoặc dùng bản tải về bên dưới.
 
-Để dùng bản cục bộ, tải [trình xem HTML](https://github.com/pmhieu39/3dthuvien/releases/download/offline-viewer-98f0b9c/Forma3D.html) và [dữ liệu tại GitHub](https://github.com/pmhieu39/3dthuvien). Đặt trình xem vào thư mục dữ liệu vừa tải. Khi sao chép trang, hãy giữ các thư mục ABO, BeMat, DoThi, KienTruc, MoPhong, MoRong và WeedsJS cạnh tệp HTML. Danh-muc-mo-rong.csv liệt kê phần mở rộng và từng phiên bản mô phỏng, không đếm lại toàn bộ thư viện cũ.
+Để dùng bản cục bộ, tải [trình xem HTML](https://github.com/pmhieu39/3dthuvien/releases/download/offline-motion-66/Forma3D.html) và [dữ liệu tại GitHub](https://github.com/pmhieu39/3dthuvien). Đặt trình xem vào thư mục dữ liệu vừa tải. Khi sao chép trang, hãy giữ các thư mục ABO, BeMat, DoThi, KienTruc, MoPhong, MoRong và WeedsJS cạnh tệp HTML. Danh-muc-mo-rong.csv liệt kê phần mở rộng và từng phiên bản mô phỏng, không đếm lại toàn bộ thư viện cũ.
 
 ## Tìm và chỉnh mô hình
 
@@ -14,6 +14,8 @@
 - **Tải cảnh HTML** giữ mã trình diễn và điều khiển. Mở lại tệp để chạy từ trạng thái ban đầu. Đồi núi và dung nham có nút xuất GLB tại thời điểm xem. Các liên kết **Nguồn mở rộng** mở trang riêng, gồm các thư viện, plugin theo phần mềm và dữ liệu VDB.
 
 ### Các điều khiển bổ sung
+
+- Trong **Nội thất** và **Đường phố**, dùng bộ lọc chuyển động để tìm 66 mẫu có tổng cộng 84 đoạn chuyển động nhúng. Mở **Chuyển động gốc**, chọn đoạn rồi nhấn **Phát**. Kéo thanh thời gian để xem từng tư thế. Tải GLB gốc để giữ các đoạn chuyển động.
 
 - **Nội thất → Sách → Mở sách PDF hoặc ảnh** mở một PDF hoặc nhiều ảnh trên thiết bị. Dùng phím mũi tên để lật trang. Chọn **Lưu trình đọc ngoại tuyến** để giữ trình đọc riêng.
 - **Sinh vật → Đàn chim và cá** có thêm bản Đàn chim 3D WebGPU. Tăng dần số lượng để tìm mức phù hợp với GPU. Bản WebGL vẫn cho chọn chim hoặc cá.
