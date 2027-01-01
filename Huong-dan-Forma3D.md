@@ -43,6 +43,8 @@
 
 - **Ánh sáng gián tiếp · SSGI** có thể bật riêng ánh sáng gián tiếp, khử răng cưa TRAA và nhòe chuyển động. Chỉnh số lượt khử nhiễu, độ sáng và tương phản. Nếu máy chạy chậm, giảm độ phân giải SSGI xuống 75% hoặc 50%.
 
+- **Hồ nước tương tác** cho phép tạo gợn bằng chuột hoặc đặt số giọt mưa mỗi giây. Chọn bán kính và độ mạnh trong **Gợn sóng**. Mục **Vật thể** có hình cầu, khối lập phương, nút xuyến và vịt cao su. Dùng nút ☰ để xem hướng dẫn.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
