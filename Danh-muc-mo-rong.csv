@@ -11297,3 +11297,102 @@ Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · bảng táp
 Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_door/intercity_bus_door.glb,b3b-197,GLB cục bộ,2334884
 Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · nắp khoang động cơ,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_engine_door/intercity_bus_engine_door.glb,b3b-198,GLB cục bộ,1054724
 Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa khoang hành lý,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_luggage_door/intercity_bus_luggage_door.glb,b3b-199,GLB cục bộ,454584
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · giá để hành lý,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_luggage_rack/intercity_bus_luggage_rack.glb,b3c-2,GLB cục bộ,1441212
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · gương,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_mirror/intercity_bus_mirror.glb,b3c-3,GLB cục bộ,326144
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cặp ghế,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_seat_pair/intercity_bus_seat_pair.glb,b3c-4,GLB cục bộ,3010288
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · biển tuyến,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_sign/intercity_bus_sign.glb,b3c-5,GLB cục bộ,1470016
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · đèn hậu,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_tail_light/intercity_bus_tail_light.glb,b3c-6,GLB cục bộ,783652
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa sổ,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_window/intercity_bus_window.glb,b3c-7,GLB cục bộ,1111772
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa sổ góc,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_window_corner/intercity_bus_window_corner.glb,b3c-8,GLB cục bộ,310024
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa sổ tài xế,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_window_driver/intercity_bus_window_driver.glb,b3c-9,GLB cục bộ,1106696
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · cửa sổ sau,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_window_rear/intercity_bus_window_rear.glb,b3c-10,GLB cục bộ,393740
+Phương tiện,Bộ phận xe,Bộ phận xe khách liên tỉnh · kính chắn gió,PandhuWibowo/asia-3d-assets assets/parts/intercity_bus_windscreen/intercity_bus_windscreen.glb,b3c-11,GLB cục bộ,1319152
+Phương tiện,Bộ phận xe,Bộ phận xe máy · heo dầu phanh,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_brake_caliper/motorcycle_brake_caliper.glb,b3c-12,GLB cục bộ,180456
+Phương tiện,Bộ phận xe,Bộ phận xe máy · đĩa phanh,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_brake_disc/motorcycle_brake_disc.glb,b3c-13,GLB cục bộ,238012
+Phương tiện,Bộ phận xe,Bộ phận xe máy · bộ chế hòa khí,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_carburettor/motorcycle_carburettor.glb,b3c-14,GLB cục bộ,186228
+Phương tiện,Bộ phận xe,Bộ phận xe máy · động cơ,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_engine/motorcycle_engine.glb,b3c-15,GLB cục bộ,1504068
+Phương tiện,Bộ phận xe,Bộ phận xe máy · ống xả,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_exhaust/motorcycle_exhaust.glb,b3c-16,GLB cục bộ,581984
+Phương tiện,Bộ phận xe,Bộ phận xe máy · ốp thân xe,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_fairing/motorcycle_fairing.glb,b3c-17,GLB cục bộ,1557568
+Phương tiện,Bộ phận xe,Bộ phận xe máy · gác chân,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_footrests/motorcycle_footrests.glb,b3c-18,GLB cục bộ,646364
+Phương tiện,Bộ phận xe,Bộ phận xe máy · phuộc trước,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_fork/motorcycle_fork.glb,b3c-19,GLB cục bộ,681064
+Phương tiện,Bộ phận xe,Bộ phận xe máy · khung xe,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_frame/motorcycle_frame.glb,b3c-20,GLB cục bộ,773308
+Phương tiện,Bộ phận xe,Bộ phận xe máy · tay lái,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_handlebar/motorcycle_handlebar.glb,b3c-21,GLB cục bộ,639840
+Phương tiện,Bộ phận xe,Bộ phận xe máy · gương chiếu hậu,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_mirrors/motorcycle_mirrors.glb,b3c-22,GLB cục bộ,193428
+Phương tiện,Bộ phận xe,Bộ phận xe máy · vè trước,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_mudguard_front/motorcycle_mudguard_front.glb,b3c-23,GLB cục bộ,282340
+Phương tiện,Bộ phận xe,Bộ phận xe máy · vè sau,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_mudguard_rear/motorcycle_mudguard_rear.glb,b3c-24,GLB cục bộ,313324
+Phương tiện,Bộ phận xe,Bộ phận xe máy · yên xe,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_seat/motorcycle_seat.glb,b3c-25,GLB cục bộ,396252
+Phương tiện,Bộ phận xe,Bộ phận xe máy · giảm xóc,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_shock/motorcycle_shock.glb,b3c-26,GLB cục bộ,340672
+Phương tiện,Bộ phận xe,Bộ phận xe máy · ốp hông,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_side_covers/motorcycle_side_covers.glb,b3c-27,GLB cục bộ,1221872
+Phương tiện,Bộ phận xe,Bộ phận xe máy · gắp sau,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_swingarm/motorcycle_swingarm.glb,b3c-28,GLB cục bộ,466180
+Phương tiện,Bộ phận xe,Bộ phận xe máy · đèn hậu,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_tail_light/motorcycle_tail_light.glb,b3c-29,GLB cục bộ,117136
+Phương tiện,Bộ phận xe,Bộ phận xe máy · lốp xe,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_tyre/motorcycle_tyre.glb,b3c-30,GLB cục bộ,677680
+Phương tiện,Bộ phận xe,Bộ phận xe máy · bánh trước,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_wheel_front/motorcycle_wheel_front.glb,b3c-31,GLB cục bộ,1875112
+Phương tiện,Bộ phận xe,Bộ phận xe máy · bánh sau,PandhuWibowo/asia-3d-assets assets/parts/motorcycle_wheel_rear/motorcycle_wheel_rear.glb,b3c-32,GLB cục bộ,1788384
+Phương tiện,Bộ phận xe,Bộ phận ô tô MPV · bánh xe,PandhuWibowo/asia-3d-assets assets/parts/mpv_wheel/mpv_wheel.glb,b3c-33,GLB cục bộ,2349172
+Phương tiện,Bộ phận xe,Bộ phận ô tô SUV · cửa trước,PandhuWibowo/asia-3d-assets assets/parts/suv_door_front/suv_door_front.glb,b3c-34,GLB cục bộ,4075796
+Phương tiện,Bộ phận xe,Bộ phận ô tô SUV · cửa sau,PandhuWibowo/asia-3d-assets assets/parts/suv_door_rear/suv_door_rear.glb,b3c-35,GLB cục bộ,3186004
+Phương tiện,Bộ phận xe,Bộ phận ô tô SUV · bánh xe,PandhuWibowo/asia-3d-assets assets/parts/suv_wheel/suv_wheel.glb,b3c-36,GLB cục bộ,2433056
+Đồ vật,Sản phẩm châu Á,Grip pin máy ảnh,PandhuWibowo/asia-3d-assets assets/products/camera_battery_handle/camera_battery_handle.glb,b3c-37,GLB cục bộ,1453492
+Đồ vật,Sản phẩm châu Á,Micrô cài áo máy ảnh,PandhuWibowo/asia-3d-assets assets/products/camera_clip_microphone/camera_clip_microphone.glb,b3c-38,GLB cục bộ,3125076
+Đồ vật,Sản phẩm châu Á,Nắp bảo vệ máy ảnh,PandhuWibowo/asia-3d-assets assets/products/camera_cover/camera_cover.glb,b3c-39,GLB cục bộ,902872
+Đồ vật,Sản phẩm châu Á,Chân máy ảnh mini,PandhuWibowo/asia-3d-assets assets/products/camera_mini_tripod/camera_mini_tripod.glb,b3c-40,GLB cục bộ,650540
+Đồ vật,Sản phẩm châu Á,Túi đựng máy ảnh,PandhuWibowo/asia-3d-assets assets/products/camera_pouch/camera_pouch.glb,b3c-41,GLB cục bộ,1226324
+Đồ vật,Sản phẩm châu Á,Ngàm dây đeo máy ảnh,PandhuWibowo/asia-3d-assets assets/products/camera_strap_mount/camera_strap_mount.glb,b3c-42,GLB cục bộ,1938068
+Đồ vật,Sản phẩm châu Á,Dây đeo máy ảnh cổ tay,PandhuWibowo/asia-3d-assets assets/products/camera_wrist_strap/camera_wrist_strap.glb,b3c-43,GLB cục bộ,1243164
+Đồ vật,Sản phẩm châu Á,Tương ớt,PandhuWibowo/asia-3d-assets assets/products/chili_sauce/chili_sauce.glb,b3c-44,GLB cục bộ,99824
+Đồ vật,Sản phẩm châu Á,Các gói cà phê,PandhuWibowo/asia-3d-assets assets/products/coffee_sachets/coffee_sachets.glb,b3c-45,GLB cục bộ,124860
+Đồ vật,Sản phẩm châu Á,Sữa đặc,PandhuWibowo/asia-3d-assets assets/products/condensed_milk/condensed_milk.glb,b3c-46,GLB cục bộ,112424
+Đồ vật,Sản phẩm châu Á,Nước tăng lực,PandhuWibowo/asia-3d-assets assets/products/energy_drink/energy_drink.glb,b3c-47,GLB cục bộ,107768
+Đồ vật,Sản phẩm châu Á,Điện thoại phổ thông,PandhuWibowo/asia-3d-assets assets/products/feature_phone/feature_phone.glb,b3c-48,GLB cục bộ,292604
+Đồ vật,Sản phẩm châu Á,Nước mắm,PandhuWibowo/asia-3d-assets assets/products/fish_sauce/fish_sauce.glb,b3c-49,GLB cục bộ,99352
+Đồ vật,Sản phẩm châu Á,Bình gas,PandhuWibowo/asia-3d-assets assets/products/gas_cylinder/gas_cylinder.glb,b3c-50,GLB cục bộ,83436
+Đồ vật,Sản phẩm châu Á,Ly trà đá,PandhuWibowo/asia-3d-assets assets/products/iced_tea_glass/iced_tea_glass.glb,b3c-51,GLB cục bộ,92232
+Đồ vật,Sản phẩm châu Á,Mì ly ăn liền,PandhuWibowo/asia-3d-assets assets/products/instant_noodle_cup/instant_noodle_cup.glb,b3c-52,GLB cục bộ,120556
+Đồ vật,Sản phẩm châu Á,Gói mì ăn liền,PandhuWibowo/asia-3d-assets assets/products/instant_noodle_pack/instant_noodle_pack.glb,b3c-53,GLB cục bộ,105988
+Đồ vật,Sản phẩm châu Á,Máy quay chống rung bỏ túi,PandhuWibowo/asia-3d-assets assets/products/pocket_gimbal_camera/pocket_gimbal_camera.glb,b3c-54,GLB cục bộ,2141900
+Đồ vật,Sản phẩm châu Á,Kệ hàng,PandhuWibowo/asia-3d-assets assets/products/store_shelf/store_shelf.glb,b3c-55,GLB cục bộ,1437932
+Đồ vật,Sản phẩm châu Á,Chai trà,PandhuWibowo/asia-3d-assets assets/products/tea_bottle/tea_bottle.glb,b3c-56,GLB cục bộ,109204
+Đồ vật,Sản phẩm châu Á,Cáp USB-C,PandhuWibowo/asia-3d-assets assets/products/usb_c_cable/usb_c_cable.glb,b3c-57,GLB cục bộ,2160160
+Đồ vật,Sản phẩm châu Á,Bình nước 20 lít,PandhuWibowo/asia-3d-assets assets/products/water_gallon/water_gallon.glb,b3c-58,GLB cục bộ,115748
+Đường phố,Hạ tầng giao thông,Đường bê tông vỡ,PandhuWibowo/asia-3d-assets assets/street/broken_concrete_road/broken_concrete_road.glb,b3c-59,GLB cục bộ,9372932
+Đường phố,Hạ tầng giao thông,Đường sụt lún,PandhuWibowo/asia-3d-assets assets/street/collapsed_road/collapsed_road.glb,b3c-61,GLB cục bộ,13559624
+Đường phố,Hạ tầng giao thông,Đường nứt,PandhuWibowo/asia-3d-assets assets/street/cracked_road/cracked_road.glb,b3c-63,GLB cục bộ,11537704
+Đường phố,Hạ tầng giao thông,Đường cao tốc vạch đôi màu vàng,PandhuWibowo/asia-3d-assets assets/street/double_yellow_highway/double_yellow_highway.glb,b3c-64,GLB cục bộ,15188628
+Đường phố,Hạ tầng giao thông,Đường cao tốc có rãnh,PandhuWibowo/asia-3d-assets assets/street/grooved_highway/grooved_highway.glb,b3c-65,GLB cục bộ,21270340
+Đường phố,Hạ tầng giao thông,Đường lầy lội,PandhuWibowo/asia-3d-assets assets/street/muddy_road/muddy_road.glb,b3c-66,GLB cục bộ,12718608
+Đường phố,Hạ tầng giao thông,Đường cao tốc thông thoáng,PandhuWibowo/asia-3d-assets assets/street/open_highway/open_highway.glb,b3c-67,GLB cục bộ,19511796
+Đường phố,Hạ tầng giao thông,Biển hiệu Pecel Lele,PandhuWibowo/asia-3d-assets assets/street/pecel_lele_banner/pecel_lele_banner.glb,b3c-68,GLB cục bộ,1405136
+Đường phố,Hạ tầng giao thông,Đường đầy ổ gà,PandhuWibowo/asia-3d-assets assets/street/potholed_road/potholed_road.glb,b3c-69,GLB cục bộ,10003788
+Đường phố,Hạ tầng giao thông,Các lớp kết cấu mặt đường,PandhuWibowo/asia-3d-assets assets/street/road_layers/road_layers.glb,b3c-70,GLB cục bộ,18605420
+Đường phố,Hạ tầng giao thông,Cột điện,PandhuWibowo/asia-3d-assets assets/street/utility_pole/utility_pole.glb,b3c-72,GLB cục bộ,1975044
+Đường phố,Hạ tầng giao thông,Đường bị xói lở,PandhuWibowo/asia-3d-assets assets/street/washed_out_road/washed_out_road.glb,b3c-73,GLB cục bộ,13575892
+Đường phố,Hạ tầng giao thông,Vạch kẻ vàng nút giao,PandhuWibowo/asia-3d-assets assets/street/yellow_box_junction/yellow_box_junction.glb,b3c-75,GLB cục bộ,20943288
+Phương tiện,Xe chuyên dụng,Xe minibus Angkot,PandhuWibowo/asia-3d-assets assets/vehicles/angkot/angkot.glb,b3c-76,GLB cục bộ,1038772
+Phương tiện,Xe chuyên dụng,Xe đẩy bakso,PandhuWibowo/asia-3d-assets assets/vehicles/bakso_cart/bakso_cart.glb,b3c-77,GLB cục bộ,2585112
+Phương tiện,Xe chuyên dụng,Xe đẩy bakso bằng nhôm,PandhuWibowo/asia-3d-assets assets/vehicles/bakso_cart_aluminium/bakso_cart_aluminium.glb,b3c-78,GLB cục bộ,1321920
+Phương tiện,Xe chuyên dụng,Xe đẩy bakso có decal,PandhuWibowo/asia-3d-assets assets/vehicles/bakso_cart_printed/bakso_cart_printed.glb,b3c-79,GLB cục bộ,2548200
+Phương tiện,Xe hai bánh,Xe xích lô ba bánh,PandhuWibowo/asia-3d-assets assets/vehicles/becak/becak.glb,b3c-80,GLB cục bộ,431924
+Phương tiện,Xe chuyên dụng,Xe buýt đô thị,PandhuWibowo/asia-3d-assets assets/vehicles/city_bus/city_bus.glb,b3c-81,GLB cục bộ,1672092
+Phương tiện,Xe hai bánh,Xe đạp địa hình đổ đèo,PandhuWibowo/asia-3d-assets assets/vehicles/downhill_bike/downhill_bike.glb,b3c-82,GLB cục bộ,9168996
+Phương tiện,Ô tô,Ô tô SUV điện,PandhuWibowo/asia-3d-assets assets/vehicles/electric_suv/electric_suv.glb,b3c-83,GLB cục bộ,9088852
+Phương tiện,Xe chuyên dụng,Xe khách liên tỉnh,PandhuWibowo/asia-3d-assets assets/vehicles/intercity_bus/intercity_bus.glb,b3c-84,GLB cục bộ,1736440
+Phương tiện,Ô tô,Ô tô MPV hạng sang,PandhuWibowo/asia-3d-assets assets/vehicles/luxury_mpv/luxury_mpv.glb,b3c-85,GLB cục bộ,7488124
+Phương tiện,Xe hai bánh,Xe tay ga maxi thanh lịch,PandhuWibowo/asia-3d-assets assets/vehicles/maxi_scooter_elegant/maxi_scooter_elegant.glb,b3c-86,GLB cục bộ,3397636
+Phương tiện,Xe hai bánh,Xe tay ga maxi thể thao,PandhuWibowo/asia-3d-assets assets/vehicles/maxi_scooter_sport/maxi_scooter_sport.glb,b3c-87,GLB cục bộ,3228632
+Phương tiện,Tàu thuyền,Du thuyền máy,PandhuWibowo/asia-3d-assets assets/vehicles/motor_yacht/motor_yacht.glb,b3c-88,GLB cục bộ,11965012
+Phương tiện,Xe chuyên dụng,Xe bán tải,PandhuWibowo/asia-3d-assets assets/vehicles/pickup_truck/pickup_truck.glb,b3c-89,GLB cục bộ,1215248
+Phương tiện,Xe hai bánh,Xe máy underbone,PandhuWibowo/asia-3d-assets assets/vehicles/underbone_motorcycle/underbone_motorcycle.glb,b3c-90,GLB cục bộ,2507532
+Cảnh quan,Hiệu ứng nước,Bọt khí,PandhuWibowo/asia-3d-assets assets/water/air_bubbles/air_bubbles.glb,b3c-91,GLB cục bộ,4191000
+Cảnh quan,Hiệu ứng nước,Tia nước hình vương miện,PandhuWibowo/asia-3d-assets assets/water/water_crown/water_crown.glb,b3c-92,GLB cục bộ,2348448
+Cảnh quan,Hiệu ứng nước,Giọt nước,PandhuWibowo/asia-3d-assets assets/water/water_drop/water_drop.glb,b3c-93,GLB cục bộ,1080920
+Cảnh quan,Hiệu ứng nước,Tia nước phun,PandhuWibowo/asia-3d-assets assets/water/water_jet/water_jet.glb,b3c-94,GLB cục bộ,1293704
+Cảnh quan,Hiệu ứng nước,Dòng nước rót,PandhuWibowo/asia-3d-assets assets/water/water_pour/water_pour.glb,b3c-95,GLB cục bộ,4378348
+Cảnh quan,Hiệu ứng nước,Tia nước bắn ngược,PandhuWibowo/asia-3d-assets assets/water/water_rebound/water_rebound.glb,b3c-96,GLB cục bộ,1047324
+Cảnh quan,Hiệu ứng nước,Giọt nước hình giọt lệ,PandhuWibowo/asia-3d-assets assets/water/water_teardrop/water_teardrop.glb,b3c-97,GLB cục bộ,1225800
+Phương tiện,Xe châu Á,Xe minibus Angkot · bản xa,PandhuWibowo/asia-3d-assets site/play/light/angkot_far.glb,b3c-98,GLB cục bộ,849516
+Phương tiện,Xe châu Á,Xe xích lô ba bánh · bản xa,PandhuWibowo/asia-3d-assets site/play/light/becak_far.glb,b3c-99,GLB cục bộ,716112
+Đồ vật,Đạo cụ châu Á,Túi giao hàng · bản xa,PandhuWibowo/asia-3d-assets site/play/light/delivery_bag_far.glb,b3c-100,GLB cục bộ,259508
+Đồ vật,Đạo cụ châu Á,Bình gas · bản xa,PandhuWibowo/asia-3d-assets site/play/light/gas_cylinder_far.glb,b3c-102,GLB cục bộ,121736
+Đồ vật,Nhạc cụ châu Á,Trống kendang · bản xa,PandhuWibowo/asia-3d-assets site/play/light/kendang_far.glb,b3c-103,GLB cục bộ,543108
+Nội thất,Nội thất châu Á,Ghế đẩu nhựa · bản xa,PandhuWibowo/asia-3d-assets site/play/light/plastic_stool_far.glb,b3c-105,GLB cục bộ,167576
+Đồ vật,Đạo cụ châu Á,Bình nước · bản xa,PandhuWibowo/asia-3d-assets site/play/light/water_gallon_far.glb,b3c-108,GLB cục bộ,140564
