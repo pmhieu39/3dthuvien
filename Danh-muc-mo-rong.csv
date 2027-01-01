@@ -9774,7 +9774,7 @@ Cây cối,WeedsJS,Dẻ gai trưởng thành,WeedsJS,weed-mature-beech,GLB theo 
 Nội thất,Sách,Alice ở xứ sở thần tiên,Lewis Carroll,book-alice,GLB trang đang mở,
 Mô phỏng,Nước,Biển và sóng vỡ bờ,IanCadle/Ultra-Water,bien,HTML,776363
 Mô phỏng,Nước,Hồ nước tương tác,jeantimex/threejs-water,ho,HTML,1569467
-Mô phỏng,Bầu trời,Mây thể tích,lovisdotio/cloud-lab,may,HTML,4770781
+Mô phỏng,Bầu trời,Mây thể tích,lovisdotio/cloud-lab,may,HTML,4802971
 Mô phỏng,Địa hình,Đường mòn xuyên rừng,StarKnightt/jungle-trail,rung,HTML,1341157
 Mô phỏng,Vật lý,Xe và hệ thống treo,icurtis1/raycast-vehicle,xe,HTML,28517666
 Mô phỏng,Sinh vật,Đàn chim và cá,ercang/boids-js,dan,HTML,694307
@@ -9783,13 +9783,13 @@ Mô phỏng,Ánh sáng và lửa,Tia sáng qua kính màu,nwnuyhs/polanaluz,tia,
 Mô phỏng,Ánh sáng và lửa,Ánh sáng gián tiếp · SSGI,0beqz/realism-effects,ssgi,HTML,794672
 Mô phỏng,Địa hình,Đạp xe trên đường làng,StarKnightt/summer-cycle,he,HTML,1009478
 Mô phỏng,Ánh sáng và lửa,Phòng kính · HDRI,gkjohnson/three-gpu-pathtracer,gi,HTML,2880033
-Mô phỏng,Thời tiết,Mưa trên kính,SardineFish/raindrop-fx,mua,HTML,830869
+Mô phỏng,Thời tiết,Mưa trên kính,SardineFish/raindrop-fx,mua,HTML,1561727
 Mô phỏng,Thời tiết,"Mưa, tuyết và sét",mrdoob/three.js,gio,HTML,612923
-Mô phỏng,Địa hình,Đồi núi và xói mòn,mrdoob/three.js,dat,HTML,641744
+Mô phỏng,Địa hình,Đồi núi và xói mòn,mrdoob/three.js,dat,HTML,642183
 Mô phỏng,Vật lý,Vải bay trong gió,mrdoob/three.js,vai,HTML,604933
-Mô phỏng,Vật lý,Tay máy · FABRIK,mrdoob/three.js,tay,HTML,606407
+Mô phỏng,Vật lý,"Tay máy · FABRIK, CCD và kết hợp",upf-gti/IK-threejs,tay,HTML,647505
 Mô phỏng,Âm thanh,Âm thanh không gian,resonance-audio/resonance-audio-web-sdk,am,HTML,731899
-Mô phỏng,Ánh sáng và lửa,Khói và tia lửa,mrdoob/three.js,no,HTML,609054
+Mô phỏng,Ánh sáng và lửa,Khói và tia lửa,Alchemist0823/three.quarks,no,HTML,918014
 Mô phỏng,Vật lý,Va chạm vật rắn,dimforge/rapier,roi,HTML,4943807
 Mô phỏng,Bầu trời,Khí quyển và mây cách điệu,mrdoob/three.js,troi,HTML,627804
 Mô phỏng,Ánh sáng và lửa,Dung nham nguội dần,mrdoob/three.js,nham,HTML,641783
@@ -9797,4 +9797,6 @@ Mô phỏng,Nước,Biển nhiệt đới,baditaflorin/threejs-water-free,tsl,HT
 Mô phỏng,Nước,Đại dương FFT,iodiot/webgpu-ocean,ift,HTML,1125144
 Mô phỏng,Nước,Poseidon,owenyuwono/poseidon,pos,HTML,2536009
 Mô phỏng,Nước,Splash,matsuoka-601/Splash,splash,HTML,3287472
-Mô phỏng,Ánh sáng và lửa,Lửa và khói thể tích,dgreenheck/threejs-fire-pro,khoi,HTML,1962222
+Mô phỏng,Ánh sáng và lửa,Lửa và khói thể tích,dgreenheck/threejs-fire-pro,khoi,HTML,1962636
+Mô phỏng,Sinh vật,Đàn chim 3D · WebGPU,jtsorlinis/BoidsWebGPU,baygpu,HTML,1130831
+Nội thất,Sách,Sách lật từ PDF hoặc ảnh,Mozilla PDF.js,sach,HTML,2020078

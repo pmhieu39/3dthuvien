@@ -1,0 +1,31 @@
+# Forma3D · Thư viện mở rộng
+
+[Mở thư viện trực tuyến](https://3dthuvien.mh39.online) hoặc dùng bản tải về bên dưới.
+
+Để dùng bản cục bộ, tải [trình xem HTML](https://github.com/pmhieu39/3dthuvien/releases/download/offline-viewer-98f0b9c/Forma3D.html) và [dữ liệu tại GitHub](https://github.com/pmhieu39/3dthuvien). Đặt trình xem vào thư mục dữ liệu vừa tải. Khi sao chép trang, hãy giữ các thư mục ABO, BeMat, DoThi, KienTruc, MoPhong, MoRong và WeedsJS cạnh tệp HTML. Danh-muc-mo-rong.csv liệt kê phần mở rộng và từng phiên bản mô phỏng, không đếm lại toàn bộ thư viện cũ.
+
+## Tìm và chỉnh mô hình
+
+- **Cây cối → WeedsJS · 236** có 236 mẫu. Chọn Điều chỉnh để đổi tham số được mẫu hỗ trợ. Với Đỗ quyên lá lớn, mức Đầy đủ có 150.111 tam giác, Trung bình có 26.259. Với Sồi trưởng thành, có thể chỉnh tuổi, mùa và dáng tán. Khôi phục mẫu để trở về cây ban đầu.
+- **Đường phố** có mặt đường, đèn, biển báo và đồ vật ngoài phố. **Nội thất** có bộ lọc theo nguồn và loại đồ. Có thể lăn chuột trên dải hình để xem tiếp.
+- **Nội thất → Sách** có Alice ở xứ sở thần tiên với 12 chương tiếng Anh, 146 trang theo bố cục trên web. Nút chuyển trang có hiệu ứng lật. GLB lưu cặp trang đang mở.
+- **Vật liệu** có 19 mẫu PBR. Chọn mặt phẳng hoặc hình cầu, chỉnh lặp, độ nổi và độ nhám. Mục tải 4 bản đồ gốc chứa màu, pháp tuyến, độ nhám và độ cao. Các ảnh 2K có cạnh dài 2.048 pixel. Bê tông Concrete034 có tỷ lệ gốc 2:1.
+- **Mô phỏng** có 21 cảnh và 6 phiên bản bổ sung trong bộ chọn của các cảnh biển, hồ, bốn nguyên tố và đàn chim. Chọn WebGPU trên máy có hỗ trợ. Cảnh 3D nặng có thể cần thời gian biên dịch khi mở lần đầu. Mở toàn màn hình để điều khiển dễ hơn, nhấn Esc để thoát. Cảnh rừng có bốn mức chất lượng. Âm thanh không gian cần nhấn bật.
+- **Tải cảnh HTML** giữ mã trình diễn và điều khiển. Mở lại tệp để chạy từ trạng thái ban đầu. Đồi núi và dung nham có nút xuất GLB tại thời điểm xem. Các liên kết **Nguồn mở rộng** mở trang riêng, gồm các thư viện, plugin theo phần mềm và dữ liệu VDB.
+
+### Các điều khiển bổ sung
+
+- **Nội thất → Sách → Mở sách PDF hoặc ảnh** mở một PDF hoặc nhiều ảnh trên thiết bị. Dùng phím mũi tên để lật trang. Chọn **Lưu trình đọc ngoại tuyến** để giữ trình đọc riêng.
+- **Sinh vật → Đàn chim và cá** có thêm bản Đàn chim 3D WebGPU. Tăng dần số lượng để tìm mức phù hợp với GPU. Bản WebGL vẫn cho chọn chim hoặc cá.
+- **Tay máy** hỗ trợ FABRIK, CCD và kết hợp. Chọn hai tay hoặc đổi giới hạn góc gập để xem sai số bám đích.
+- **Khói và tia lửa** có vụ nổ, vệt khói và xoáy lửa. **Mây thể tích** có sáu kiểu mây. **Đồi núi và xói mòn** cho chỉnh dòng sông, xói mòn nhiệt và góc nghỉ.
+
+## Phạm vi dữ liệu
+
+Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 7.935 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
+
+Đã đối chiếu siêu dữ liệu GLB của 7.953 mẫu Amazon với danh sách tệp nguồn. Có 4 tệp gốc không nhúng ảnh, dùng màu vật liệu. Phép kiểm tra này không đánh giá hình ảnh của từng mô hình trực tuyến. Khả năng hiển thị phụ thuộc trình duyệt, GPU và dung lượng bộ nhớ.
+
+## Khi chia sẻ
+
+Tải kèm ghi công hoặc giấy phép của từng nguồn. Giữ các tệp giấy phép của cảnh mô phỏng cạnh bản HTML nếu phân phối lại. Nút tải miễn phí không thay đổi điều kiện sử dụng của tác giả. Bản trực tuyến được triển khai trên Cloudflare Pages.
