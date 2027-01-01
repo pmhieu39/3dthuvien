@@ -41,6 +41,8 @@
 
 - **Âm thanh không gian** dùng tín hiệu nhiễu thử. Mũi tên chỉ hướng nghe tại tâm cảnh. Xoay camera để đổi hướng hoặc chọn hướng cố định. So sánh phòng gạch, đường hầm, phòng tiêu âm và ngoài trời. Đặt vận tốc về 0 để thử một vị trí nguồn.
 
+- **Ánh sáng gián tiếp · SSGI** có thể bật riêng ánh sáng gián tiếp, khử răng cưa TRAA và nhòe chuyển động. Chỉnh số lượt khử nhiễu, độ sáng và tương phản. Nếu máy chạy chậm, giảm độ phân giải SSGI xuống 75% hoặc 50%.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
