@@ -22,6 +22,7 @@
 - **Tay máy** hỗ trợ FABRIK, CCD và kết hợp. Chọn hai tay hoặc đổi giới hạn góc gập để xem sai số bám đích.
 - **Khói và tia lửa** có vụ nổ, vệt khói và xoáy lửa. **Mây thể tích** có sáu kiểu mây. **Đồi núi và xói mòn** cho chỉnh dòng sông, xói mòn nhiệt và góc nghỉ.
 
+- Trong **Đồi núi và xói mòn → Chế độ → Đường và sông**, chọn đồng cỏ, cao nguyên hoặc núi tuyết. Chỉnh mặt đường, bề rộng đường, bề rộng sông, cây, hạt giống và độ nét. **Tải GLB** lưu cả đường, cầu, sông và rừng dưới dạng các phần riêng. Trên điện thoại, chạm **Điều chỉnh** để mở lại bảng sau khi chuyển chế độ.
 - Trong **Đồi núi và xói mòn**, bấm **Địa hình vô tận** ở phía trên trái để chuyển sang bộ sinh của ZyFou. Lần đầu khởi tạo có thể lâu khi dùng GPU yếu. Giữ W, A, S hoặc D để di chuyển, kéo để xoay và cuộn để thu phóng. GLB lưu địa hình quanh tâm với màu bề mặt. ZIP có thêm bản đồ độ cao và thông số JSON. Mặt nước động chỉ dùng trong trình xem.
 
 ## Phạm vi dữ liệu
