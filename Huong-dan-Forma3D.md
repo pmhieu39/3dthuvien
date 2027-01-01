@@ -22,9 +22,13 @@
 - **Tay máy** hỗ trợ FABRIK, CCD và kết hợp. Chọn hai tay hoặc đổi giới hạn góc gập để xem sai số bám đích.
 - **Khói và tia lửa** có vụ nổ, vệt khói và xoáy lửa. **Mây thể tích** có sáu kiểu mây. **Đồi núi và xói mòn** cho chỉnh dòng sông, xói mòn nhiệt và góc nghỉ.
 
+- Trong **Đồi núi và xói mòn**, bấm **Địa hình vô tận** ở phía trên trái để chuyển sang bộ sinh của ZyFou. Lần đầu khởi tạo có thể lâu khi dùng GPU yếu. Giữ W, A, S hoặc D để di chuyển, kéo để xoay và cuộn để thu phóng. GLB lưu địa hình quanh tâm với màu bề mặt. ZIP có thêm bản đồ độ cao và thông số JSON. Mặt nước động chỉ dùng trong trình xem.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
+
+[Báo cáo vật liệu Amazon](Kiem-tra-vat-lieu-ABO.csv) ghi nhận 8.006 vật liệu và 24.216 ảnh có tham chiếu trong các GLB gốc. Kiểm tra liên kết ảnh và tọa độ UV không xác nhận độ nét khi dựng từng mẫu.
 
 Đã đối chiếu siêu dữ liệu GLB của 7.953 mẫu Amazon với danh sách tệp nguồn. Có 4 tệp gốc không nhúng ảnh. Trong đó, chân nến B07B8JXP8G dùng vật liệu báo lỗi màu hồng. Forma3D dựng lại kính và đế bê tông dựa trên ảnh tham khảo. Bản sửa giữ 2.820 tam giác và được tải mặc định. Liên kết Amazon ABO vẫn mở tệp nguồn. Đã kiểm tra dữ liệu hình học và ảnh của 17 GLB trên 100 MB. Đã đối chiếu 8 tệp tải qua Chrome với bản gốc trước khi sửa chân nến. Phép kiểm tra này không đánh giá hình ảnh của từng mô hình trực tuyến. Khả năng hiển thị phụ thuộc trình duyệt, GPU và dung lượng bộ nhớ.
 
