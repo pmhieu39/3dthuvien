@@ -60,3 +60,5 @@ Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội th�
 Tải kèm ghi công hoặc giấy phép của từng nguồn. Giữ các tệp giấy phép của cảnh mô phỏng cạnh bản HTML nếu phân phối lại. Nút tải miễn phí không thay đổi điều kiện sử dụng của tác giả. Bản trực tuyến được triển khai trên Cloudflare Pages.
 
 - **Bầu trời → Tạo hành tinh** dùng mã nguồn MIT từ eashba/planets-generator. Có thể tạo hành tinh ngẫu nhiên, đổi góc nhìn và tải cảnh HTML để chạy ngoại tuyến.
+
+- **Bầu trời → Thiên hà** dùng dgreenheck/webgpu-galaxy (MIT). Mặc định 100.000 hạt, tải HTML để chạy ngoại tuyến trên thiết bị có WebGPU.
