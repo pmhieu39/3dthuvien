@@ -29,6 +29,8 @@
 
 - **Dung nham nguội dần** có chế độ hạt 3D và bề mặt liền. Chỉnh lưu lượng, tốc độ nguội, khuếch tán nhiệt và độ nhớt để quan sát dòng chảy. Chọn **Tạm dừng** rồi **Tải GLB** để lưu hình học tại một thời điểm. Nút **Dòng trên lưới** mở lại mô hình mặt đất cũ. Đây là mô phỏng minh họa của Forma3D có bước dự đoán và hiệu chỉnh áp suất, không phải bản chuyển mã bộ giải PCISPH của bkueng.
 
+- **Đồi núi và xói mòn → Chế độ → Nước nông · GPU** chạy trên WebGL 2 với bộ đệm màu dấu phẩy động. Chế độ này chỉ xuất hiện nếu thiết bị hỗ trợ. Chỉnh lượng mưa, dòng sông, bốc hơi, ma sát, bồi tụ và số bước mô phỏng. Hai lớp màu thể hiện trầm tích và tốc độ nước tương đối, không dùng làm số liệu đo thực địa. **Tải GLB** lưu bề mặt và màu lớp đang chọn. Đây là bản tính dòng chảy theo độ chênh mặt nước của Forma3D. Tham khảo [Webgl-Erosion](https://github.com/lanlou123/Webgl-Erosion) và [threeErosion](https://github.com/bigbigbig2/threeErosion).
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
