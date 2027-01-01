@@ -156,6 +156,14 @@ readerLink()
  footer.insertBefore(a,footer.lastElementChild)
  }
  }
+ for(const source of panel.querySelectorAll(':scope > details')){
+ if(!source.textContent.includes('Cities: Skylines II'))continue
+ const title=source.querySelector('summary')
+ if(!title)continue
+ title.textContent='Cities: Skylines II · Nguồn và quyền sử dụng'
+ title.style.cssText='font-size:11px;line-height:1.55;color:#285c4c;font-weight:400;cursor:pointer'
+ footer.insertBefore(source,footer.lastElementChild)
+ }
  if(panel.lastElementChild!==footer)panel.append(footer)
  }
  new MutationObserver(refresh).observe(panel,{childList:true})
