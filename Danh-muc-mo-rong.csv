@@ -1024,7 +1024,7 @@ Nội thất,Ghế và sofa,Hearth Log Bench,Polyfork,hearth-log-bench-c3c5ec,GL
 Nội thất,Bàn,Heavy Timber Picnic Table,Polyfork,heavy-timber-picnic-table-1ac060,GLB cục bộ,74640
 Nội thất,Thảm và rèm,Helmet with Lamellar Neck Curtain,Polyfork,helmet-with-lamellar-neck-e1759a,GLB cục bộ,99424
 Nội thất,Bàn,Hetep Offering Table,Polyfork,hetep-offering-table-546b86,GLB cục bộ,124788
-Nội thất,Đồ gia dụng,Highway Culvert,Polyfork,highway-culvert-71f3bf,GLB cục bộ,105624
+Đường phố,Mặt đường,Cống thoát nước cao tốc,Polyfork,highway-culvert-71f3bf,GLB cục bộ,105624
 Đường phố,Mặt đường,Highway Tile,Polyfork,highway-tile-3a705e,GLB cục bộ,15500
 Đường phố,Đèn đường,Hong Kong Numbered Street Lamp,Polyfork,hong-kong-numbered-street-37b479,GLB cục bộ,64380
 Đường phố,Biển báo,Hong Kong Street Name Sign,Polyfork,hong-kong-street-name-f1dd16,GLB cục bộ,140432
@@ -9800,3 +9800,6 @@ Mô phỏng,Nước,Splash,matsuoka-601/Splash,splash,HTML,3287472
 Mô phỏng,Ánh sáng và lửa,Lửa và khói thể tích,dgreenheck/threejs-fire-pro,khoi,HTML,1962636
 Mô phỏng,Sinh vật,Đàn chim 3D · WebGPU,jtsorlinis/BoidsWebGPU,baygpu,HTML,1130831
 Nội thất,Sách,Sách lật từ PDF hoặc ảnh,Mozilla PDF.js,sach,HTML,2020078
+Đường phố,Biển báo,Giá long môn Hà Nội – Nội Bài,MHM,gantry,GLB cục bộ,374384
+Đường phố,Biển báo,Biển trạm dừng nghỉ,MHM,rest-stop,GLB cục bộ,98028
+Đường phố,Biển báo,Biển chỉ hướng Đà Nẵng,MHM,distance,GLB cục bộ,100444
