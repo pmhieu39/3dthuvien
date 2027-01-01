@@ -6,4 +6,4 @@ Thư viện tiếng Việt cho phép xem và tải từng mẫu. Vui lòng giữ
 
 Các tệp dữ liệu trong thư mục mô hình được đóng gói cho trình xem. Để lấy GLB, hãy mở trang web và chọn mô hình cần tải.
 
-[Tải trình xem cục bộ](https://github.com/pmhieu39/3dthuvien/releases/download/offline-motion-66/Forma3D.html) · [Hướng dẫn và dữ liệu cần tải](Huong-dan-Forma3D.md) · [Danh mục mở rộng](Danh-muc-mo-rong.csv)
+[Tải trình xem cục bộ](https://github.com/pmhieu39/3dthuvien/releases/download/viewer-glass-v1/Forma3D.html) · [Hướng dẫn và dữ liệu cần tải](Huong-dan-Forma3D.md) · [Danh mục mở rộng](Danh-muc-mo-rong.csv)

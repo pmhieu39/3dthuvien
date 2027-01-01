@@ -2,7 +2,7 @@
 
 [Mở thư viện trực tuyến](https://3dthuvien.mh39.online) hoặc dùng bản tải về bên dưới.
 
-Để dùng bản cục bộ, tải [trình xem HTML](https://github.com/pmhieu39/3dthuvien/releases/download/offline-motion-66/Forma3D.html) và [dữ liệu tại GitHub](https://github.com/pmhieu39/3dthuvien). Đặt trình xem vào thư mục dữ liệu vừa tải. Khi sao chép trang, hãy giữ các thư mục ABO, BeMat, DoThi, KienTruc, MoPhong, MoRong và WeedsJS cạnh tệp HTML. Danh-muc-mo-rong.csv liệt kê phần mở rộng và từng phiên bản mô phỏng, không đếm lại toàn bộ thư viện cũ.
+Để dùng bản cục bộ, tải [trình xem HTML](https://github.com/pmhieu39/3dthuvien/releases/download/viewer-glass-v1/Forma3D.html) và [dữ liệu tại GitHub](https://github.com/pmhieu39/3dthuvien). Đặt trình xem vào thư mục dữ liệu vừa tải. Khi sao chép trang, hãy giữ các thư mục ABO, BeMat, DoThi, KienTruc, MoPhong, MoRong và WeedsJS cạnh tệp HTML. Danh-muc-mo-rong.csv liệt kê phần mở rộng và từng phiên bản mô phỏng, không đếm lại toàn bộ thư viện cũ.
 
 ## Tìm và chỉnh mô hình
 
@@ -24,9 +24,9 @@
 
 ## Phạm vi dữ liệu
 
-Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 7.935 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
+Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
 
-Đã đối chiếu siêu dữ liệu GLB của 7.953 mẫu Amazon với danh sách tệp nguồn. Có 4 tệp gốc không nhúng ảnh, dùng màu vật liệu. Phép kiểm tra này không đánh giá hình ảnh của từng mô hình trực tuyến. Khả năng hiển thị phụ thuộc trình duyệt, GPU và dung lượng bộ nhớ.
+Đã đối chiếu siêu dữ liệu GLB của 7.953 mẫu Amazon với danh sách tệp nguồn. Có 4 tệp gốc không nhúng ảnh. Trong đó, chân nến B07B8JXP8G dùng vật liệu báo lỗi màu hồng. Forma3D dựng lại kính và đế bê tông dựa trên ảnh tham khảo. Bản sửa giữ 2.820 tam giác và được tải mặc định. Liên kết Amazon ABO vẫn mở tệp nguồn. Đã kiểm tra dữ liệu hình học và ảnh của 17 GLB trên 100 MB. Đã đối chiếu 8 tệp tải qua Chrome với bản gốc trước khi sửa chân nến. Phép kiểm tra này không đánh giá hình ảnh của từng mô hình trực tuyến. Khả năng hiển thị phụ thuộc trình duyệt, GPU và dung lượng bộ nhớ.
 
 ## Khi chia sẻ
 
