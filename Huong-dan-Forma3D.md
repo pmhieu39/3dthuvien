@@ -27,6 +27,8 @@
 
 - **Mây thể tích → Mở VDB** cho phép chọn sáu tệp mẫu từ OpenVDB hoặc đọc tệp cục bộ tối đa 160 MiB. Kéo để xoay, cuộn để thu phóng, chọn lớp dữ liệu và điều chỉnh mật độ, góc nắng, độ nét. Trình xem hiển thị mật độ đơn sắc, không mô phỏng màu lửa. **Tải VDB gốc** giữ nguyên dữ liệu mẫu. Khi dùng ngoại tuyến, hãy tải trước tệp cần xem. Dữ liệu Disney, JangaFX và CGHeven được cung cấp qua trang tác giả và có điều kiện sử dụng riêng.
 
+- **Dung nham nguội dần** có chế độ hạt 3D và bề mặt liền. Chỉnh lưu lượng, tốc độ nguội, khuếch tán nhiệt và độ nhớt để quan sát dòng chảy. Chọn **Tạm dừng** rồi **Tải GLB** để lưu hình học tại một thời điểm. Nút **Dòng trên lưới** mở lại mô hình mặt đất cũ. Đây là mô phỏng minh họa của Forma3D có bước dự đoán và hiệu chỉnh áp suất, không phải bản chuyển mã bộ giải PCISPH của bkueng.
+
 ## Phạm vi dữ liệu
 
 Có 1.582 GLB cục bộ trong phần mở rộng đường phố và nội thất. Trong 7.953 mẫu Amazon Berkeley Objects, 18 mẫu nằm trong nhóm cục bộ, 1 mẫu được nhúng trong trình xem và 7.934 mẫu nạp GLB trực tuyến. Các ảnh thu nhỏ có sẵn trên máy và không phải ảnh kết cấu dùng để dựng mô hình. Khi nguồn trực tuyến không phản hồi, hãy dùng Thử lại hoặc liên kết GLB gốc.
